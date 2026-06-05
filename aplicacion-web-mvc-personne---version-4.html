@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/es-java-web-mvc-mai-2006/aplicacion-web-mvc-person---version-4.html">
+        <link rel="canonical" href="https://stahe.github.io/es-java-web-mvc-mai-2006/aplicacion-web-mvc-personne---version-4.html">
       
       
         <link rel="prev" href="la-biblioteca-de-etiquetas-jstl.html">
       
       
-        <link rel="next" href="aplicacion-web-mvc-person---version-5.html">
+        <link rel="next" href="aplicacion-web-mvc-personne---version-5.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>9. Aplicación web MVC [person] – Versión 4 - Fundamentos del desarrollo web MVC en Java a través de ejemplos</title>
+        <title>9. Aplicación web MVC [personne] – version 4 - Fundamentos del desarrollo web MVC en Java a través de ejemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#9-aplicacion-web-mvc-person-version-4" class="md-skip">
+        <a href="#9-aplicacion-web-mvc-personne-version-4" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              9. Aplicación web MVC [person] – Versión 4
+              9. Aplicación web MVC [personne] – version 4
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="herramientas-utilizadas-en-este-documento.html" class="md-nav__link">
+      <a href="herramientas-utilizadas-en-el-documento.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Herramientas utilizadas en este documento
+    2. Herramientas utilizadas en el documento
   
 
     
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="conceptos-basicos-del-desarrollo-web-en-java.html" class="md-nav__link">
+      <a href="fundamentos-del-desarrollo-web-en-java.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Conceptos básicos del desarrollo web en Java
+    3. Fundamentos del desarrollo web en Java
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="desarrollo-mvc-modelo-vista-controlador.html" class="md-nav__link">
+      <a href="desarrollo-mvc-modelo---vista---controlador.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Desarrollo MVC (Modelo-Vista-Controlador)
+    4. Desarrollo MVC (Modelo – Vista – Controlador)
   
 
     
@@ -411,14 +413,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacion-web-mvc-person---version-1.html" class="md-nav__link">
+      <a href="aplicacion-web-mvc-personne---version-1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Aplicación web MVC [person] – Versión 1
+    5. Aplicación web MVC [personne] – version 1
   
 
     
@@ -438,14 +440,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacion-web-mvc-person---version-2.html" class="md-nav__link">
+      <a href="aplicacion-web-mvc-personne---version-2.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Aplicación web MVC [person] – Versión 2
+    6. Aplicación web MVC [personne] – version 2
   
 
     
@@ -465,14 +467,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacion-web-mvc-person---version-3.html" class="md-nav__link">
+      <a href="aplicacion-web-mvc-personne---version-3.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Aplicación web MVC [person] – Versión 3
+    7. Aplicación web MVC [personne] – version 3
   
 
     
@@ -535,7 +537,7 @@
   <span class="md-ellipsis">
     
   
-    9. Aplicación web MVC [person] – Versión 4
+    9. Aplicación web MVC [personne] – version 4
   
 
     
@@ -546,14 +548,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="aplicacion-web-mvc-person---version-4.html" class="md-nav__link md-nav__link--active">
+      <a href="aplicacion-web-mvc-personne---version-4.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    9. Aplicación web MVC [person] – Versión 4
+    9. Aplicación web MVC [personne] – version 4
   
 
     
@@ -601,22 +603,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#93-el-codigo-de-la-vista" class="md-nav__link">
+  <a href="#93-el-codigo-de-las-vistas" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.3. El código de la vista
+        9.3. El código de las vistas
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="9.3. El código de la vista">
+    <nav class="md-nav" aria-label="9.3. El código de las vistas">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#931-la-vista-form" class="md-nav__link">
+  <a href="#931-la-vista-formulaire" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.3.1. La vista [form]
+        9.3.1. La vista [formulaire]
       
     </span>
   </a>
@@ -624,10 +626,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#932-la-vista-respuesta" class="md-nav__link">
+  <a href="#932-la-vista-reponse" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.3.2. La vista [respuesta]
+        9.3.2. La vista [reponse]
       
     </span>
   </a>
@@ -635,10 +637,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#933-la-vista-errors" class="md-nav__link">
+  <a href="#933-la-vista-erreurs" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.3.3. La vista [errors]
+        9.3.3. La vista [erreurs]
       
     </span>
   </a>
@@ -651,10 +653,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#94-prueba-de-vistas" class="md-nav__link">
+  <a href="#94-pruebas-de-las-vistas" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.4. Prueba de vistas
+        9.4. Pruebas de las vistas
       
     </span>
   </a>
@@ -737,14 +739,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacion-web-mvc-person---version-5.html" class="md-nav__link">
+      <a href="aplicacion-web-mvc-personne---version-5.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Aplicación web MVC [person] – Versión 5
+    10. Aplicación web MVC [personne] – version 5
   
 
     
@@ -764,14 +766,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacion-web-mvc-person---version-6.html" class="md-nav__link">
+      <a href="aplicacion-web-mvc-personne---version-6.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Aplicación web MVC [person] – Versión 6
+    11. Aplicación web MVC [personne] – version 6
   
 
     
@@ -791,14 +793,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacion-web-mvc-person---version-7.html" class="md-nav__link">
+      <a href="aplicacion-web-mvc-personne---version-7.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Aplicación web MVC [person] – Versión 7
+    12. Aplicación web MVC [personne] – version 7
   
 
     
@@ -818,14 +820,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacion-web-mvc-person---version-8.html" class="md-nav__link">
+      <a href="aplicacion-web-mvc-personne---version-8.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Aplicación web MVC [person] – Versión 8
+    13. Aplicación web MVC [personne] – version 8
   
 
     
@@ -1098,51 +1100,14 @@
 
 
 
-<h1 id="9-aplicacion-web-mvc-person-version-4">9. <span style="color: #365f91">Aplicación web MVC [person] – Versión 4</span></h1>
+<h1 id="9-aplicacion-web-mvc-personne-version-4">9. <span style="color: #365f91"><strong>Aplicación web MVC [personne] – version 4</strong></span></h1>
 <p>Esta versión utiliza la biblioteca de etiquetas JSTL presentada anteriormente.</p>
-<h2 id="91-el-proyecto-eclipse">9.1. <span style="color: #4f81bd"><strong><span style="color: #4f81bd">El proyecto Eclipse</span></strong></span></h2>
-<p>Para crear el proyecto Eclipse [mvc-personne-04] para la aplicación web [/personne4], duplique el proyecto [mvc-personne-03] siguiendo el procedimiento descrito en la sección<a href="#personne2-eclipse"><u><span style="color: #0563c1"> 6.2</span></u></a> de la página<a href="#personne2-eclipse"><u><span style="color: #0563c1"> 78</span></u></a>.</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000E20000018E954B13DB.png" width="158" height="279" style="display:inline-block; margin:4px;width:4.189cm;height:7.377cm;" class="odt-zoomable" data-zoom-src="images/10000000000000E20000018E954B13DB.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000017600000067F57B7DA1.png" width="262" height="72" style="display:inline-block; margin:4px;width:6.939cm;height:1.91cm;" class="odt-zoomable" data-zoom-src="images/100000000000017600000067F57B7DA1.png" /></td></tr></table>
+<h2 id="91-el-proyecto-eclipse">9.1. <span style="color: #4f81bd">El proyecto Eclipse</span></h2>
+<p>Para crear el proyecto Eclipse [mvc-personne-04] de la aplicación web [/personne4], se duplicará el proyecto [mvc-personne-03] siguiendo el procedimiento descrito en el apartado <a href="aplicacion-web-mvc-personne---version-2.html#personne2-eclipse"><u><span style="color: #0563c1"> 6.2</span></u></a>, página<a href="aplicacion-web-mvc-personne---version-2.html#personne2-eclipse"><u><span style="color: #0563c1"> 78</span></u></a>.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000E20000018E954B13DB.png" width="158" height="279" style="display:inline-block; margin:4px;width:4.189cm;height:7.377cm;" class="odt-zoomable" data-zoom-src="images/10000000000000E20000018E954B13DB.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000017600000067F57B7DA1.png" width="262" height="72" style="display:inline-block; margin:4px;width:6.939cm;height:1.91cm;" class="odt-zoomable" data-zoom-src="images/100000000000017600000067F57B7DA1.png" /></td></tr></table>
 
 <h2 id="92-configuracion-de-la-aplicacion-web-personne4">9.2. <span style="color: #4f81bd">Configuración de la aplicación web [personne4]</span></h2>
 <p>El archivo <strong>web.xml</strong> de la aplicación <strong>/personne4</strong> es el siguiente:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;?<span style="color:#3f7f7f">xml </span><span style="color:#7f007f">version</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;1.0&quot; </span><span style="color:#7f007f">encoding</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;UTF-8&quot;</span>?&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">web-app </span><span style="color:#7f007f">id</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;WebApp_ID&quot; </span><span style="color:#7f007f">version</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;2.4&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2a00ff">    </span><span style="color:#7f007f">xmlns</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;http://java.sun.com/xml/ns/j2ee&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2a00ff">    </span><span style="color:#7f007f">xmlns:xsi</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;http://www.w3.org/2001/XMLSchema-instance&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2a00ff">    </span><span style="color:#7f007f">xsi:schemaLocation</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;http://java.sun.com/xml/ns/j2ee http://java.sun.com/xml/ns/j2ee/web-app_2_4.xsd&quot;</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">display-name</span><span style="color:#008080">&gt;</span><span style="color:#000000">mvc-personne-04</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">display-name</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#3f5fbf">...</span></span></span>
-</code></pre></div>
-
-<p>Este archivo es idéntico al de la versión anterior, salvo por la línea 6, donde el nombre de visualización de la aplicación web ha cambiado a [mvc-personne-04].</p>
-<p>La página de inicio [index.jsp] cambia:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;%@ <span style="color:#3f7f7f">page </span><span style="color:#7f007f">language</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;java&quot; </span><span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;text/html; charset=ISO-8859-1&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2a00ff">    </span><span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;ISO-8859-1&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@ </span><span style="color:#3f7f7f">taglib </span><span style="color:#7f007f">uri</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;/WEB-INF/c.tld&quot; </span><span style="color:#7f007f">prefix</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;c&quot; </span><span style="color:#bf5f3f">%&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">c:redirect </span><span style="color:#7f007f">url</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;/main&quot;</span><span style="color:#008080">/&gt;</span></span></span>
-</code></pre></div>
-
-<ul>
-  <li>línea 5: la página [index.jsp] redirige al cliente a la URL [/main], que conduce al controlador [ServletPersonne] de la aplicación [/personne4]. La etiqueta &lt;c:redirect&gt; pertenece a la biblioteca JSTL / Core. Tiene la particularidad de completar la URL de su atributo [url] añadiendo:
-  </li>
-  <li>el prefijo [/context], donde [context] es el contexto de la aplicación, en este caso [personne4].
-  </li>
-  <li>el sufijo [?jsessionid=id_session] si el navegador que realiza la solicitud no ha enviado una cookie de sesión. El identificador [jsessionid] hace referencia al identificador del token de sesión enviado por el servidor web a sus clientes. Depende del servidor web. En este caso, es el del servidor Tomcat. [id_session] es el propio token de sesión.
-  </li>
-</ul>
-
-<p>Por lo tanto, la URL de redireccionamiento real en la línea 5 de [index.jsp] es la URL [/person4/main?jsessionid=XX], donde XX es el token de sesión. Esto se muestra en la página siguiente, obtenida tras solicitar inicialmente la URL [http://localhost:8080/personne4]:</p>
-<p><img src="images/10000000000001C900000100E465AB41.png" width="320" height="179" style="width:8.46cm;height:4.74cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C900000100E465AB41.png" /></p>
-<p>La relación entre la etiqueta &lt;c:redirect&gt; y el token de sesión es bastante sutil. Es demasiado pronto para profundizar en ella aquí, pero tendremos la oportunidad de volver sobre ella más adelante.</p>
-<h2 id="93-el-codigo-de-la-vista">9.3. <span style="color: #4f81bd">El código de la vista</span></h2>
-<h3 id="931-la-vista-form">9.3.1. <span style="color: #4f81bd">La vista [form]</span></h3>
-<p>Esta vista no ha cambiado:</p>
-<p><img src="images/10000000000001C900000100E465AB41.png" width="320" height="179" style="width:8.46cm;height:4.74cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C900000100E465AB41.png" /></p>
-<p>Se genera mediante la siguiente página JSP [formulaire.jsp]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@ </span><span style="color:#3f7f7f">page </span><span style="color:#7f007f">language</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;java&quot; </span><span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;text/html; charset=ISO-8859-1&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2a00ff">  </span><span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;ISO-8859-1&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
@@ -1188,21 +1153,8 @@
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 </code></pre></div>
 
-<p>Novedades:</p>
-<ul>
-  <li>Línea 4: Declaración de la biblioteca de etiquetas JSTL / Core
-  </li>
-  <li>Líneas 21, 25: Recuperación de los atributos [name, age] de la plantilla de la página. Tenga en cuenta que estos atributos se buscarán sucesivamente en la solicitud, la sesión y la aplicación de la página JSP. En nuestro caso, el controlador los colocará en la sesión.
-  </li>
-  <li>Ya no hay ningún código Java al principio de la página JSP para recuperar el modelo de página debido a la implementación anterior.
-  </li>
-</ul>
-
-<h3 id="932-la-vista-respuesta">9.3.2. <span style="color: #4f81bd">La vista [respuesta]</span></h3>
-<p>Esta vista no ha cambiado:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000163000000FE805EBD6A.png" width="248" height="178" style="display:inline-block; margin:4px;width:6.57cm;height:4.701cm;" class="odt-zoomable" data-zoom-src="images/1000000000000163000000FE805EBD6A.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000132000000E5D2700262.png" width="214" height="160" style="display:inline-block; margin:4px;width:5.669cm;height:4.242cm;" class="odt-zoomable" data-zoom-src="images/1000000000000132000000E5D2700262.png" /></td></tr></table>
-
-<p>La nueva página JSP [response.jsp] es la siguiente:</p>
+<p>Este archivo es idéntico al de la version anterior, salvo en la línea 6, donde el nombre de visualización de la aplicación web ha cambiado a [mvc-personne-04].</p>
+<p>La página de inicio [index.jsp] cambia:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@ </span><span style="color:#3f7f7f">page </span><span style="color:#7f007f">language</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;java&quot; </span><span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;text/html; charset=ISO-8859-1&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2a00ff">    </span><span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;ISO-8859-1&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
@@ -1238,19 +1190,23 @@
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 </code></pre></div>
 
-<p>Novedades:</p>
 <ul>
-  <li>línea 4: declaración de la biblioteca de etiquetas JSTL / Core
+  <li>línea 5: la página [index.jsp] redirige al cliente hacia url [/main], que conduce al controlador [ServletPersonne] de la aplicación [/personne4]. La etiqueta &lt;c:redirect&gt; pertenece a la biblioteca JSTL / Core. Tiene la particularidad de completar el atributo [url] de Url añadiéndole:
   </li>
-  <li>Líneas 16, 20, 28: recuperación de los atributos [name, age, formSubmitLink] en la plantilla de la página. Ya no hay ningún código Java en la parte superior de la página JSP para recuperarlos.
+  <li>el prefijo [/contexte], donde [contexte] es el contexto de la aplicación, en este caso [personne4].
+  </li>
+  <li>el sufijo [?jsessionid=id_session] si el navegador que realiza la solicitud no ha enviado una cookie de sesión. El identificador [jsessionid] designa el identificador del token de sesión enviado por el servidor web a sus clients. Depende del servidor web. En este caso, es el del servidor Tomcat. [id_session] es el propio token de sesión.
   </li>
 </ul>
 
-<h3 id="933-la-vista-errors">9.3.3. <span style="color: #4f81bd">La vista [errors]</span></h3>
+<p>Por lo tanto, el verdadero Url de redireccionamiento de la línea 5 de [index.jsp] es elUrl [/personne4/main?jsessionid=XX], donde XX es el token de sesión. Esto es lo que muestra la página siguiente, obtenida tras solicitar inicialmente el Url [http://localhost:8080/personne4]:</p>
+<p><img src="images/10000000000001C900000100E465AB41.png" width="320" height="179" style="width:8.46cm;height:4.74cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C900000100E465AB41.png" /></p>
+<p>La relación entre la etiqueta &lt;c:redirect&gt; y el token de sesión es bastante sutil. Su análisis resulta prematuro en este momento, pero tendremos ocasión de volver sobre ello.</p>
+<h2 id="93-el-codigo-de-las-vistas">9.3. <span style="color: #4f81bd">El código de las vistas</span></h2>
+<h3 id="931-la-vista-formulaire">9.3.1. <span style="color: #4f81bd">La vista [formulaire]</span></h3>
 <p>Esta vista no ha cambiado:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000195000000CDC590A812.png" width="284" height="144" style="display:inline-block; margin:4px;width:7.519cm;height:3.806cm;" class="odt-zoomable" data-zoom-src="images/1000000000000195000000CDC590A812.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000169000000FFB9EB5CDB.png" width="253" height="179" style="display:inline-block; margin:4px;width:6.69cm;height:4.725cm;" class="odt-zoomable" data-zoom-src="images/1000000000000169000000FFB9EB5CDB.png" /></td></tr></table>
-
-<p>La nueva página JSP [errors.jsp] es la siguiente:</p>
+<p><img src="images/10000000000001C900000100E465AB41.png" width="320" height="179" style="width:8.46cm;height:4.74cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C900000100E465AB41.png" /></p>
+<p>Se genera mediante la página JSP [formulaire.jsp] siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@ </span><span style="color:#3f7f7f">page </span><span style="color:#7f007f">language</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;java&quot; </span><span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;text/html; charset=ISO-8859-1&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2a00ff">    </span><span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;ISO-8859-1&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
@@ -1284,21 +1240,21 @@
 <ul>
   <li>línea 4: declaración de la biblioteca de etiquetas JSTL / Core
   </li>
-  <li>Líneas 13–15: Visualización de la lista de errores mediante JSTL
+  <li>líneas 21, 25: recuperación de atributos [nom, age] en la plantilla de la página. Recordemos que estos atributos se buscarán sucesivamente en la solicitud [request], la sesión [session] y la aplicación [application] de la página JSP. En nuestro caso, el controlador los colocará en la sesión.
   </li>
-  <li>Ya no hay ningún código Java en la parte superior de la página JSP para recuperar su plantilla.
+  <li>Ya no hay código Java al principio de la página JSP para recuperar la plantilla de la página debido al funcionamiento anterior.
   </li>
 </ul>
 
-<h2 id="94-prueba-de-vistas">9.4. <span style="color: #4f81bd">Prueba de vistas</span></h2>
-<p>Para probar las vistas anteriores, duplicamos sus páginas JSP en la carpeta /WebContent/JSP del proyecto Eclipse:</p>
-<p><img src="images/100000000000015D0000014DEC0E83C0.png" width="175" height="167" style="width:4.618cm;height:4.406cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015D0000014DEC0E83C0.png" /></p>
-<p>A continuación, en la carpeta JSP, se modifican las páginas de la siguiente manera:</p>
-<p>[form.jsp]:</p>
+<h3 id="932-la-vista-reponse">9.3.2. <span style="color: #4f81bd">La vista [reponse]</span></h3>
+<p>Esta vista no ha cambiado:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000163000000FE805EBD6A.png" width="248" height="178" style="display:inline-block; margin:4px;width:6.57cm;height:4.701cm;" class="odt-zoomable" data-zoom-src="images/1000000000000163000000FE805EBD6A.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000132000000E5D2700262.png" width="214" height="160" style="display:inline-block; margin:4px;width:5.669cm;height:4.242cm;" class="odt-zoomable" data-zoom-src="images/1000000000000132000000E5D2700262.png" /></td></tr></table>
+
+<p>La nueva página JSP [reponse.jsp] es la siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// -- test : on crée le modèle de la page</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// -- prueba: creamos la plantilla de página</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  session.setAttribute(</span><span style="color:#2a00ff">&quot;nom&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;tintin&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  session.setAttribute(</span><span style="color:#2a00ff">&quot;age&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;30&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">%&gt;</span></span>
@@ -1308,12 +1264,23 @@
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 </code></pre></div>
 
-<p>Se han añadido las líneas 4 y 5 para crear la plantilla que requiere la página.</p>
-<p>[response.jsp]:</p>
+<p>Novedades:</p>
+<ul>
+  <li>línea 4: declaración de la biblioteca de etiquetas JSTL / Core
+  </li>
+  <li>líneas 16, 20, 28: recuperación de atributos [nom, age, lienRetourFormulaire] en la plantilla de la página. Ya no hay código Java al principio de la página JSP para recuperarlo.
+  </li>
+</ul>
+
+<h3 id="933-la-vista-erreurs">9.3.3. <span style="color: #4f81bd">La vista [erreurs]</span></h3>
+<p>Esta vista no ha cambiado:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000195000000CDC590A812.png" width="284" height="144" style="display:inline-block; margin:4px;width:7.519cm;height:3.806cm;" class="odt-zoomable" data-zoom-src="images/1000000000000195000000CDC590A812.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000169000000FFB9EB5CDB.png" width="253" height="179" style="display:inline-block; margin:4px;width:6.69cm;height:4.725cm;" class="odt-zoomable" data-zoom-src="images/1000000000000169000000FFB9EB5CDB.png" /></td></tr></table>
+
+<p>La nueva página JSP [erreurs.jsp] es la siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// -- test : on crée le modèle de la page</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// -- prueba: creamos la plantilla de página</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  request.setAttribute(</span><span style="color:#2a00ff">&quot;nom&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;milou&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  request.setAttribute(</span><span style="color:#2a00ff">&quot;age&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;10&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  request.setAttribute(</span><span style="color:#2a00ff">&quot;lienRetourFormulaire&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;Retour au formulaire&quot;</span><span style="color:#000000">);</span></span></span>
@@ -1326,12 +1293,25 @@
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
 </code></pre></div>
 
-<p>Se han añadido las líneas 4 a 6 para crear la plantilla que requiere la página.</p>
-<p>[errors.jsp]:</p>
+<p>Novedades:</p>
+<ul>
+  <li>línea 4: declaración de la biblioteca de etiquetas JSTL / Core
+  </li>
+  <li>líneas 13-15: visualización de la lista de errores mediante JSTL
+  </li>
+  <li>ya no hay código Java al principio de la página JSP para recuperar la plantilla de la misma.
+  </li>
+</ul>
+
+<h2 id="94-pruebas-de-las-vistas">9.4. <span style="color: #4f81bd">Pruebas de las vistas</span></h2>
+<p>Para realizar las pruebas de las vistas anteriores, duplicamos sus páginas JSP en la carpeta /WebContent/JSP del proyecto Eclipse:</p>
+<p><img src="images/100000000000015D0000014DEC0E83C0.png" width="175" height="167" style="width:4.618cm;height:4.406cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015D0000014DEC0E83C0.png" /></p>
+<p>A continuación, en la carpeta JSP, las páginas se modifican de la siguiente manera:</p>
+<p>[formulaire.jsp]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// -- test : on crée le modèle de la page</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// -- prueba: creamos la plantilla de página</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  ArrayList&lt;String&gt; erreurs1=</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> ArrayList&lt;String&gt;();</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  erreurs1.add(</span><span style="color:#2a00ff">&quot;erreur1&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  erreurs1.add(</span><span style="color:#2a00ff">&quot;erreur2&quot;</span><span style="color:#000000">);</span></span></span>
@@ -1344,40 +1324,22 @@
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 </code></pre></div>
 
-<p>Se han añadido las líneas 4 a 8 para crear la plantilla que requiere la página.</p>
-<p>Inicie Tomcat si aún no lo ha hecho y, a continuación, solicite las siguientes URL:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000154000000FB82B2F70E.png" width="238" height="176" style="display:inline-block; margin:4px;width:6.301cm;height:4.651cm;" class="odt-zoomable" data-zoom-src="images/1000000000000154000000FB82B2F70E.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000160000000E0D6328EC8.png" width="246" height="157" style="display:inline-block; margin:4px;width:6.519cm;height:4.149cm;" class="odt-zoomable" data-zoom-src="images/1000000000000160000000E0D6328EC8.png" /></td></tr></table>
-
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000019D000000DC78E252D6.png" width="289" height="154" style="display:inline-block; margin:4px;width:7.65cm;height:4.075cm;" class="odt-zoomable" data-zoom-src="images/100000000000019D000000DC78E252D6.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
-
-<p>Obtenemos las visitas esperadas. </p>
-<h2 id="95-el-controlador-servletpersonne">9.5. <span style="color: #4f81bd">El controlador [ServletPersonne]</span></h2>
-<p>El controlador [ServletPersonne] de la aplicación web [/personne3] gestionará las siguientes acciones:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b><mark style="background-color: #c0c0c0">No.</mark></b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b><mark style="background-color: #c0c0c0">solicitud</mark></b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b><mark style="background-color: #c0c0c0">origen</mark></b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b><mark style="background-color: #c0c0c0">procesamiento</mark></b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">1</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">[GET /person4/main]</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">URL introducida por el usuario</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">- enviar la vista [form] vacía</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">2</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">[POST /person4/hand]</div><div style="margin:0 0 0.5em 0">con los parámetros [txtName,</div><div style="margin:0 0 0.5em 0">txtAge,</div><div style="margin:0 0 0.5em 0">action=validateForm]</div><div style="margin:0 0 0.5em 0"> publicado</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">haz clic en el</div><div style="margin:0 0 0.5em 0">[Enviar] del</div><div style="margin:0 0 0.5em 0">[formulario]</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">- comprueba los valores de los parámetros [txtName, txtAge]</div><div style="margin:0 0 0.5em 0">- si son incorrectos, envía la vista [errors(errors)]</div><div style="margin:0 0 0.5em 0">- si son correctos, envía la vista [response(name,age)]</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">3</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">[POST /person4/main]</div><div style="margin:0 0 0.5em 0">con los parámetros</div><div style="margin:0 0 0.5em 0">[action=returnForm]</div><div style="margin:0 0 0.5em 0">publicado</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">haz clic en el [Volver al</div><div style="margin:0 0 0.5em 0">formulario] desde la</div><div style="margin:0 0 0.5em 0">[respuesta] y [errores].</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">- Envía la vista del [formulario] prellenada con los últimos valores introducidos</div></td></tr></table>
-
-<p>El esqueleto del controlador [ServletPersonne] es idéntico al de la versión anterior. Repasaremos los cambios realizados en los métodos [doInit, doValidationFormulaire, doRetourFormulaire]; los métodos [init, doGet, doPost] permanecen sin cambios.</p>
-<h3 id="951-el-metodo-doinit">9.5.1. <span style="color: #4f81bd">El método [doInit]</span></h3>
-<p>Este método gestiona la solicitud n.º 1 [GET /personne4/main]. Su código es el siguiente:</p>
+<p>Las líneas 4-5 se han añadido para crear la plantilla que necesita la página.</p>
+<p>[reponse.jsp] :</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
 <span class="normal"><a href="#__codelineno-0-2">2</a></span>
 <span class="normal"><a href="#__codelineno-0-3">3</a></span>
 <span class="normal"><a href="#__codelineno-0-4">4</a></span>
 <span class="normal"><a href="#__codelineno-0-5">5</a></span>
-<span class="normal"><a href="#__codelineno-0-6">6</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="w">    </span><span class="c1">// empty form display</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">doInit</span><span class="p">(</span><span class="n">HttpServletRequest</span><span class="w"> </span><span class="n">request</span><span class="p">,</span><span class="w"> </span><span class="n">HttpServletResponse</span><span class="w"> </span><span class="n">response</span><span class="p">)</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">ServletException</span><span class="p">,</span><span class="w"> </span><span class="n">IOException</span><span class="p">{</span>
-<a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="w">        </span><span class="n">getServletContext</span><span class="p">().</span><span class="na">getRequestDispatcher</span><span class="p">((</span><span class="n">String</span><span class="p">)</span><span class="n">params</span><span class="p">.</span><span class="na">get</span><span class="p">(</span><span class="s">&quot;urlFormulaire&quot;</span><span class="p">)).</span><span class="na">forward</span><span class="p">(</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="w">                </span><span class="n">request</span><span class="p">,</span><span class="w"> </span><span class="n">response</span><span class="p">);</span>
+<span class="normal"><a href="#__codelineno-0-6">6</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="w">    </span><span class="c1">// visualización de formularios vacíos</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="w">    </span><span class="ow">void</span><span class="w"> </span><span class="nx">doInit</span><span class="p">(</span><span class="nx">HttpServletRequest</span><span class="w"> </span><span class="nx">request</span><span class="p">,</span><span class="w"> </span><span class="nx">HttpServletResponse</span><span class="w"> </span><span class="nx">response</span><span class="p">)</span><span class="w"> </span><span class="kr">throws</span><span class="w"> </span><span class="nx">ServletException</span><span class="p">,</span><span class="w"> </span><span class="nx">IOException</span><span class="p">{</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="w">        </span><span class="nx">getServletContext</span><span class="p">().</span><span class="nx">getRequestDispatcher</span><span class="p">((</span><span class="nb">String</span><span class="p">)</span><span class="nx">params</span><span class="p">.</span><span class="nx">get</span><span class="p">(</span><span class="s2">&quot;urlFormulaire&quot;</span><span class="p">)).</span><span class="nx">forward</span><span class="p">(</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="w">                </span><span class="nx">request</span><span class="p">,</span><span class="w"> </span><span class="nx">response</span><span class="p">);</span>
 <a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="w">        </span><span class="k">return</span><span class="p">;</span>
 <a id="__codelineno-0-6" name="__codelineno-0-6"></a><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
-<p>Novedades:</p>
-<ul>
-  <li>Línea 3: Se representa la vista [form]. Esta vista espera los atributos «name» y «age» en su plantilla. No los encontrará allí porque el controlador no los proporciona. En este caso, la biblioteca JSTL recuperará punteros <i>nulos </i>para estos atributos. Esto no provoca ningún error, y se mostrarán valores vacíos para los elementos <i>${name} </i>y <i>${age} </i>de la vista [form]. Esto nos sirve. De este modo, evitamos tener que inicializar el modelo de la vista [form].
-  </li>
-</ul>
-
-<h3 id="952-el-metodo-dovalidationformulaire">9.5.2. <span style="color: #4f81bd">El método [doValidationFormulaire]</span></h3>
-<p>Este método gestiona la solicitud n.º 2 [POST /person4/main] con [action, txtName, txtAge] en los elementos enviados. Su código es el siguiente:</p>
+<p>Las líneas 4-6 se han añadido para crear la plantilla que necesita la página.</p>
+<p>[erreurs.jsp] :</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
@@ -1395,56 +1357,89 @@
 <span class="normal"><a href="#__codelineno-1-15">15</a></span>
 <span class="normal"><a href="#__codelineno-1-16">16</a></span>
 <span class="normal"><a href="#__codelineno-1-17">17</a></span>
-<span class="normal"><a href="#__codelineno-1-18">18</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="w">    </span><span class="c1">// form validation</span>
+<span class="normal"><a href="#__codelineno-1-18">18</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="w">    </span><span class="c1">// validación de formularios</span>
 <a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">doValidationFormulaire</span><span class="p">(</span><span class="n">HttpServletRequest</span><span class="w"> </span><span class="n">request</span><span class="p">,</span>
 <a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="w">            </span><span class="n">HttpServletResponse</span><span class="w"> </span><span class="n">response</span><span class="p">)</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">ServletException</span><span class="p">,</span><span class="w"> </span><span class="n">IOException</span><span class="p">{</span>
-<a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="w">                </span><span class="c1">// parameters are retrieved</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="w">                </span><span class="c1">// recuperar los parámetros</span>
 <a id="__codelineno-1-5" name="__codelineno-1-5"></a><span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">nom</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">request</span><span class="p">.</span><span class="na">getParameter</span><span class="p">(</span><span class="s">&quot;txtNom&quot;</span><span class="p">);</span>
 <a id="__codelineno-1-6" name="__codelineno-1-6"></a><span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">age</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">request</span><span class="p">.</span><span class="na">getParameter</span><span class="p">(</span><span class="s">&quot;txtAge&quot;</span><span class="p">);</span>
-<a id="__codelineno-1-7" name="__codelineno-1-7"></a><span class="w">        </span><span class="c1">// stored in the session</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7"></a><span class="w">        </span><span class="c1">// almacenado en la sesión</span>
 <a id="__codelineno-1-8" name="__codelineno-1-8"></a><span class="w">        </span><span class="n">HttpSession</span><span class="w"> </span><span class="n">session</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">request</span><span class="p">.</span><span class="na">getSession</span><span class="p">(</span><span class="kc">true</span><span class="p">);</span><span class="w">        </span>
 <a id="__codelineno-1-9" name="__codelineno-1-9"></a><span class="w">        </span><span class="n">session</span><span class="p">.</span><span class="na">setAttribute</span><span class="p">(</span><span class="s">&quot;nom&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">nom</span><span class="p">);</span>
 <a id="__codelineno-1-10" name="__codelineno-1-10"></a><span class="w">        </span><span class="n">session</span><span class="p">.</span><span class="na">setAttribute</span><span class="p">(</span><span class="s">&quot;age&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">age</span><span class="p">);</span>
-<a id="__codelineno-1-11" name="__codelineno-1-11"></a><span class="w">        </span><span class="c1">// parameter verification</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11"></a><span class="w">        </span><span class="c1">// verificación de parámetros</span>
 <a id="__codelineno-1-12" name="__codelineno-1-12"></a><span class="p">...</span>
-<a id="__codelineno-1-13" name="__codelineno-1-13"></a><span class="w">        </span><span class="c1">// parameters are correct - send response page</span>
+<a id="__codelineno-1-13" name="__codelineno-1-13"></a><span class="w">        </span><span class="c1">// los parámetros son correctos - se envía la página de respuesta</span>
 <a id="__codelineno-1-14" name="__codelineno-1-14"></a><span class="w">        </span><span class="n">request</span><span class="p">.</span><span class="na">setAttribute</span><span class="p">(</span><span class="s">&quot;lienRetourFormulaire&quot;</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">String</span><span class="p">)</span><span class="n">params</span><span class="p">.</span><span class="na">get</span><span class="p">(</span><span class="s">&quot;lienRetourFormulaire&quot;</span><span class="p">));</span>
 <a id="__codelineno-1-15" name="__codelineno-1-15"></a><span class="w">        </span><span class="n">getServletContext</span><span class="p">().</span><span class="na">getRequestDispatcher</span><span class="p">((</span><span class="n">String</span><span class="p">)</span><span class="n">params</span><span class="p">.</span><span class="na">get</span><span class="p">(</span><span class="s">&quot;urlReponse&quot;</span><span class="p">)).</span><span class="na">forward</span><span class="p">(</span><span class="n">request</span><span class="p">,</span>
 <a id="__codelineno-1-16" name="__codelineno-1-16"></a><span class="w">                </span><span class="n">response</span><span class="p">);</span>
 <a id="__codelineno-1-17" name="__codelineno-1-17"></a><span class="w">        </span><span class="k">return</span><span class="p">;</span>
 <a id="__codelineno-1-18" name="__codelineno-1-18"></a><span class="w">    </span><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
-<p>Novedades:</p>
-<ul>
-  <li>Línea 15: El método [doValidationFormulaire] devuelve la vista [response]. Esta vista tiene los elementos [name, age, formReturnLink] en su modelo. [formReturnLink] se añade al modelo en la línea 14 a través de la solicitud. Los elementos [name, age] se colocan en el modelo en las líneas 8-10 a través de la sesión. En la versión anterior, también habíamos colocado los elementos [name, age] en la solicitud al enviar la vista [response] porque esa vista los esperaba allí. Aquí, con la biblioteca JSTL, sabemos que se buscarán los distintos contextos (solicitud, sesión, aplicación) para encontrar los elementos del modelo. Por lo tanto, se encontrarán en la sesión, ya que el controlador los colocó allí (líneas 8-10).
-  </li>
-</ul>
+<p>Las líneas 4-8 se han añadido para crear la plantilla que necesita la página.</p>
+<p>Inicie Tomcat si aún no lo ha hecho y solicite los siguientes url:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000154000000FB82B2F70E.png" width="238" height="176" style="display:inline-block; margin:4px;width:6.301cm;height:4.651cm;" class="odt-zoomable" data-zoom-src="images/1000000000000154000000FB82B2F70E.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000160000000E0D6328EC8.png" width="246" height="157" style="display:inline-block; margin:4px;width:6.519cm;height:4.149cm;" class="odt-zoomable" data-zoom-src="images/1000000000000160000000E0D6328EC8.png" /></td></tr></table>
 
-<h3 id="953-el-metodo-doretourformulaire">9.5.3. <span style="color: #4f81bd">El método [doRetourFormulaire]</span></h3>
-<p>Este método procesa la solicitud n.º 3 [POST /person4/main] con [action=retourFormulaire] en los elementos enviados. Su código es el siguiente:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000019D000000DC78E252D6.png" width="289" height="154" style="display:inline-block; margin:4px;width:7.65cm;height:4.075cm;" class="odt-zoomable" data-zoom-src="images/100000000000019D000000DC78E252D6.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Obtenemos las vistas esperadas. </p>
+<h2 id="95-el-controlador-servletpersonne">9.5. <span style="color: #4f81bd">El controlador [ServletPersonne]</span></h2>
+<p>El controlador [ServletPersonne] de la aplicación web [/personne3] gestionará las siguientes acciones:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b><mark style="background-color: #c0c0c0">n.º</mark></b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b><mark style="background-color: #c0c0c0">solicitud</mark></b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b><mark style="background-color: #c0c0c0">origen</mark></b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b><mark style="background-color: #c0c0c0">tratamiento</mark></b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">1</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">[GET /personne4/main]</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">url introducida por el usuario</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">- enviar la vista [formulaire] vacía</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">[POST /personne4/main]</div><div style="margin:0 0 0.5em 0">con parámetros [txtNom,</div><div style="margin:0 0 0.5em 0">txtAge,</div><div style="margin:0 0 0.5em 0">action=validationFormulaire]</div><div style="margin:0 0 0.5em 0"> publicados</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">al hacer clic en el botón</div><div style="margin:0 0 0.5em 0">[Envoyer] de la vista</div><div style="margin:0 0 0.5em 0">[formulaire]</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">- comprobar los valores de los parámetros [txtNom, txtAge]</div><div style="margin:0 0 0.5em 0">- si son incorrectos, enviar la vista [erreurs(erreurs)]</div><div style="margin:0 0 0.5em 0">- si son correctos, enviar la vista [reponse(nom,age)]</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">3</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">[POST /personne4/main]</div><div style="margin:0 0 0.5em 0">con parámetros</div><div style="margin:0 0 0.5em 0">[action=retourFormulaire]</div><div style="margin:0 0 0.5em 0">publicados</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">al hacer clic en el enlace [Volver al</div><div style="margin:0 0 0.5em 0">formulario] de las vistas</div><div style="margin:0 0 0.5em 0">[réponse] y [erreurs].</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">- Enviar la vista [formulaire] prellenada con los últimos valores introducidos</div></td></tr></table>
+
+<p>La estructura del controlador [ServletPersonne] es idéntica a la de la anterior version. Repasamos los cambios introducidos en los métodos [doInit, doValidationFormulaire, doRetourFormulaire], ya que los métodos [init, doGet, doPost] no varían.</p>
+<h3 id="951-el-metodo-doinit">9.5.1. <span style="color: #4f81bd">El método [doInit]</span></h3>
+<p>Este método procesa la solicitud n.º 1 [GET /personne4/main]. Su código es el siguiente:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span>
 <span class="normal"><a href="#__codelineno-2-2">2</a></span>
 <span class="normal"><a href="#__codelineno-2-3">3</a></span>
 <span class="normal"><a href="#__codelineno-2-4">4</a></span>
 <span class="normal"><a href="#__codelineno-2-5">5</a></span>
 <span class="normal"><a href="#__codelineno-2-6">6</a></span>
-<span class="normal"><a href="#__codelineno-2-7">7</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="w">    </span><span class="c1">// display pre-filled form</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2"></a><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">doRetourFormulaire</span><span class="p">(</span><span class="n">HttpServletRequest</span><span class="w"> </span><span class="n">request</span><span class="p">,</span><span class="w"> </span><span class="n">HttpServletResponse</span><span class="w"> </span><span class="n">response</span><span class="p">)</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">ServletException</span><span class="p">,</span><span class="w"> </span><span class="n">IOException</span><span class="p">{</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="w">        </span><span class="c1">// the form is displayed</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="w">        </span><span class="n">getServletContext</span><span class="p">().</span><span class="na">getRequestDispatcher</span><span class="p">((</span><span class="n">String</span><span class="p">)</span><span class="n">params</span><span class="p">.</span><span class="na">get</span><span class="p">(</span><span class="s">&quot;urlFormulaire&quot;</span><span class="p">)).</span><span class="na">forward</span><span class="p">(</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5"></a><span class="w">                </span><span class="n">request</span><span class="p">,</span><span class="w"> </span><span class="n">response</span><span class="p">);</span>
+<span class="normal"><a href="#__codelineno-2-7">7</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="w">    </span><span class="c1">// mostrar formulario pre-rellenado</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2"></a><span class="w">    </span><span class="ow">void</span><span class="w"> </span><span class="nx">doRetourFormulaire</span><span class="p">(</span><span class="nx">HttpServletRequest</span><span class="w"> </span><span class="nx">request</span><span class="p">,</span><span class="w"> </span><span class="nx">HttpServletResponse</span><span class="w"> </span><span class="nx">response</span><span class="p">)</span><span class="w"> </span><span class="kr">throws</span><span class="w"> </span><span class="nx">ServletException</span><span class="p">,</span><span class="w"> </span><span class="nx">IOException</span><span class="p">{</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="w">        </span><span class="c1">// mostrar el formulario</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="w">        </span><span class="nx">getServletContext</span><span class="p">().</span><span class="nx">getRequestDispatcher</span><span class="p">((</span><span class="nb">String</span><span class="p">)</span><span class="nx">params</span><span class="p">.</span><span class="nx">get</span><span class="p">(</span><span class="s2">&quot;urlFormulaire&quot;</span><span class="p">)).</span><span class="nx">forward</span><span class="p">(</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5"></a><span class="w">                </span><span class="nx">request</span><span class="p">,</span><span class="w"> </span><span class="nx">response</span><span class="p">);</span>
 <a id="__codelineno-2-6" name="__codelineno-2-6"></a><span class="w">        </span><span class="k">return</span><span class="p">;</span>
 <a id="__codelineno-2-7" name="__codelineno-2-7"></a><span class="w">    </span><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
 <p>Novedades:</p>
 <ul>
-  <li>Línea 4: se muestra la vista [form]. Esta vista espera los atributos «name» y «age» en su modelo. Los encontrará en la sesión, ya que el método [doValidationForm] los colocó allí y ese método se ejecuta necesariamente antes que el método [doReturnForm]. Por lo tanto, no es necesario inicializar el modelo [form] antes de mostrarlo en la línea 4. Como resultado, los métodos [doInit] y [doReturnForm] son idénticos, y podríamos eliminar la acción [returnForm] y sustituirla por la acción [init]. El método [doReturnForm] desaparecería entonces.
+  <li>línea 3: se muestra la vista [formulaire]. Esta espera en su modelo los atributos «nombre» y «edad». No los encontrará allí, ya que en este caso el controlador no los incluye. En este caso, la biblioteca JSTL recuperará punteros <i>nulos </i>para estos atributos. Esto no provoca errores y se mostrarán valores vacíos para los elementos <i>${nombre} </i>y <i>${edad} </i>de la vista [formulaire]. Esto nos conviene. De este modo, evitamos tener que inicializar el modelo de la vista [formulaire].
   </li>
 </ul>
 
-<h2 id="96-pruebas">9.6. <span style="color: #4f81bd"><strong><span style="color: #4f81bd">Pruebas</span></strong></span></h2>
-<p>En esta nueva versión, solo han cambiado las vistas. El controlador [ServletPersonne] permanece sin cambios. El uso de JSTL simplemente nos ha permitido utilizar más fácilmente el modelo creado por el controlador dentro de las páginas JSP.</p>
-<p>Inicie o reinicie Tomcat tras integrar el proyecto de Eclipse [personne-mvc-04]. Acceda a la URL [http://localhost:8080/personne4].</p>
+<h3 id="952-el-metodo-dovalidationformulaire">9.5.2. <span style="color: #4f81bd">El método [doValidationFormulaire]</span></h3>
+<p>Este método procesa la solicitud n.º 2 [POST /personne4/main] con [action, txtNom, txtAge] en los elementos enviados. Su código es el siguiente:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">servlet-mapping</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">servlet-name</span><span style="color:#008080">&gt;</span><span style="color:#000000">personne</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">servlet-name</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &lt;url-pattern&gt;/do/*&lt;/url-pattern&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">servlet-mapping</span><span style="color:#008080">&gt;</span></span></span>
+</code></pre></div>
+
+<p>Novedades:</p>
+<ul>
+  <li>línea 15: el método [doValidationFormulaire] envía como respuesta la vista [réponse]. Esta tiene en su modelo los elementos [nom, age, lienRetourFormulaire]. [lienRetourFormulaire] se coloca en el modelo de la línea 14, a través de la consulta. Los elementos [nom,age] se colocan en el modelo de las líneas 8-10, a través de la sesión. En el version anterior, se habían colocado los elementos [nom, age] también en la solicitud al enviar la vista [réponse], ya que esta vista los esperaba allí. Aquí, con la biblioteca JSTL, sabemos que se explorarán los diferentes contextos (solicitud, sesión, aplicación) para encontrar los elementos del modelo. Por lo tanto, se encontrarán en la sesión, ya que el controlador los ha colocado allí (líneas 8-10).
+  </li>
+</ul>
+
+<h3 id="953-el-metodo-doretourformulaire">9.5.3. <span style="color: #4f81bd">El método [doRetourFormulaire]</span></h3>
+<p>Este método procesa la solicitud n.º 3 [POST /personne4/main] con [action=retourFormulaire] en los elementos enviados. Su código es el siguiente:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1">1</a></span>
+<span class="normal"><a href="#__codelineno-3-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1"></a>        // recuperar la acción a ejecutar
+<a id="__codelineno-3-2" name="__codelineno-3-2"></a>String action=request.getPathInfo();
+</code></pre></div></td></tr></table></div>
+<p>Novedades:</p>
+<ul>
+  <li>línea 4: se muestra la vista [formulaire]. Esta espera en su modelo los atributos «nombre» y «edad». Los encontrará en la sesión, ya que el método [doValidationFormulaire] los ha introducido allí y este método se ejecuta necesariamente antes que el método [doRetourFormulaire]. Por lo tanto, no es necesario inicializar el modelo de [formulaire] antes de su visualización en la línea 4. Por lo tanto, los métodos [doInit] y [doRetourFormulaire] son idénticos y se podría eliminar la acción [retourFormulaire] para sustituirla por la acción [init]. El método [doRetourFormulaire] desaparecería entonces.
+  </li>
+</ul>
+
+<h2 id="96-pruebas">9.6. <span style="color: #4f81bd">Pruebas</span></h2>
+<p>En esta nueva version, solo cambian las vistas. El controlador [ServletPersonne], por su parte, no cambia. El uso de JSTL nos ha permitido simplemente explotar de forma más sencilla en las páginas JSP el modelo construido por el controlador.</p>
+<p>Inicie o reinicie Tomcat después de haber integrado en él el proyecto Eclipse [personne-mvc-04]. Solicite el url [http://localhost:8080/personne4].</p>
 
 
 
