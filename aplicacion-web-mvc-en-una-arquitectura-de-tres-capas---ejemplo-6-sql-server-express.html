@@ -386,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="desarrollo-mvc-modelo---vista---controlador.html" class="md-nav__link">
+      <a href="desarrollo-de-mvc-modelo---vista---controlador.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Desarrollo MVC (Modelo – Vista – Controlador)
+    4. Desarrollo de MVC (Modelo – Vista – Controlador)
   
 
     
@@ -420,7 +420,7 @@
   <span class="md-ellipsis">
     
   
-    5. Aplicación web MVC [personne] – version 1
+    5. Aplicación web MVC [personne] – versión 1
   
 
     
@@ -447,7 +447,7 @@
   <span class="md-ellipsis">
     
   
-    6. Aplicación web MVC [personne] – version 2
+    6. Aplicación web MVC [personne] – versión 2
   
 
     
@@ -474,7 +474,7 @@
   <span class="md-ellipsis">
     
   
-    7. Aplicación web MVC [personne] – version 3
+    7. Aplicación web MVC [personne] – versión 3
   
 
     
@@ -528,7 +528,7 @@
   <span class="md-ellipsis">
     
   
-    9. Aplicación web MVC [personne] – version 4
+    9. Aplicación web MVC [personne] – versión 4
   
 
     
@@ -555,7 +555,7 @@
   <span class="md-ellipsis">
     
   
-    10. Aplicación web MVC [personne] – version 5
+    10. Aplicación web MVC [personne] – versión 5
   
 
     
@@ -582,7 +582,7 @@
   <span class="md-ellipsis">
     
   
-    11. Aplicación web MVC [personne] – version 6
+    11. Aplicación web MVC [personne] – versión 6
   
 
     
@@ -609,7 +609,7 @@
   <span class="md-ellipsis">
     
   
-    12. Aplicación web MVC [personne] – version 7
+    12. Aplicación web MVC [personne] – versión 7
   
 
     
@@ -636,7 +636,7 @@
   <span class="md-ellipsis">
     
   
-    13. Aplicación web MVC [personne] – version 8
+    13. Aplicación web MVC [personne] – versión 8
   
 
     
@@ -889,10 +889,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#202-el-proyecto-eclipse-de-las-capas-dao-y-service" class="md-nav__link">
+  <a href="#202-el-proyecto-de-eclipse-de-las-capas-dao-y-service" class="md-nav__link">
     <span class="md-ellipsis">
       
-        20.2. El proyecto Eclipse de las capas [dao] y [service]
+        20.2. El proyecto de Eclipse de las capas [dao] y [service]
       
     </span>
   </a>
@@ -1013,10 +1013,10 @@
 
 <h1 id="20-aplicacion-web-mvc-en-una-arquitectura-de-tres-capas-ejemplo-6-sql-server-express">20. <span style="color: #365f91">Aplicación web MVC en una arquitectura de tres capas – Ejemplo 6, SQL Server Express</span></h1>
 <h2 id="201-la-base-de-datos-sql-server-express">20.1. <span style="color: #4f81bd">La base de datos SQL Server Express</span></h2>
-<p>En este version, vamos a instalar la lista de personas en una tabla de la base de datos SQL Server Express 2005 disponible en el url [http://msdn.microsoft.com/vstudio/express/sql/]. A continuación, las capturas de pantalla proceden del cliente EMS Manager Lite para SQL Server Express [http://www.sqlmanager.net/fr/products/mssql/manager], un cliente de administración gratuito del SGBD SQL Server Express.</p>
+<p>En esta versión, vamos a instalar la lista de personas en una tabla de la base de datos SQL Server Express 2005, disponible en la URL [http://msdn.microsoft.com/vstudio/express/sql/]. A continuación, las capturas de pantalla proceden del cliente EMS Manager Lite para SQL Server Express [http://www.sqlmanager.net/fr/products/mssql/manager], un cliente de administración gratuito de SGBD SQL Server Express.</p>
 <p>La base de datos se llama [dbpersonnes]. Contiene una tabla [PERSONNES]:</p>
 <p><img src="images/10000000000000DD000001FE0525CBEF.png" width="155" height="357" style="width:4.09cm;height:9.439cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000DD000001FE0525CBEF.png" /></p>
-<p>La tabla [PERSONNES] contendrá la lista de personas gestionadas por la aplicación web. Se ha creado con los siguientes comandos SQL:</p>
+<p>La tabla [PERSONNES] contendrá la lista de personas gestionadas por la aplicación web. Se ha creado con las siguientes órdenes SQL:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
@@ -1048,32 +1048,32 @@
 <a id="__codelineno-0-15" name="__codelineno-0-15"></a><span class="k">GO</span>
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>línea 2: la clave primaria [ID] es de tipo entero. El atributo <b> IDENTITY </b>indica que, si se inserta una fila sin valor para la columna ID de la tabla, SQL Express generará por sí mismo un número entero para esta columna. En IDENTITY(1, 1), el primer parámetro es el primer valor posible para la clave primaria, y el segundo, el incremento utilizado en la generación de números.
+  <li>línea 2: la clave primaria [ID] es de tipo entero. El atributo <b>IDENTITY </b>indica que, si se inserta una fila sin valor en la columna ID de la tabla, SQL Express generará por sí mismo un número entero para dicha columna. En IDENTITY(1, 1), el primer parámetro es el primer valor posible para la clave primaria, y el segundo, el incremento utilizado en la generación de los números.
   </li>
 </ul>
 
 <p>La tabla [PERSONNES] podría tener el siguiente contenido:</p>
 <p><img src="images/10000000000002A9000000B717D4F81D.png" width="477" height="128" style="width:12.61cm;height:3.388cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002A9000000B717D4F81D.png" /></p>
-<p>Sabemos que al insertar un objeto [Personne] mediante nuestra capa [dao], el campo [id] de dicho objeto es igual a -1 antes de la inserción y tiene un valor distinto de -1 después, siendo este valor la clave primaria asignada a la nueva línea insertada en la tabla [PERSONNES]. Veamos con un ejemplo cómo podemos conocer este valor.</p>
+<p>Sabemos que, al insertar un objeto [Personne] mediante nuestra capa [dao], el campo [id] de dicho objeto es igual a -1 antes de la inserción y tiene un valor distinto de -1 después; este valor es la clave primaria asignada a la nueva fila insertada en la tabla [PERSONNES]. Veamos con un ejemplo cómo podemos averiguar este valor.</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000056000000111694234C3.png" width="680" height="135" style="display:inline-block; margin:4px;width:17.997cm;height:3.572cm;" class="odt-zoomable" data-zoom-src="images/100000000000056000000111694234C3.png" /></td></tr></table>
 
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000054F00000155AC585660.png" width="680" height="170" style="display:inline-block; margin:4px;width:17.979cm;height:4.51cm;" class="odt-zoomable" data-zoom-src="images/100000000000054F00000155AC585660.png" /></td></tr></table>
 
 <p><span id="dao-sqlexpress-exemple-insertion" name="dao-sqlexpress-exemple-insertion" class="odt-bookmark-anchor"></span></p>
-<p>La orden SQL </p>
+<p>El pedido SQL </p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="k">SELECT</span><span class="w"> </span><span class="o">@@</span><span class="k">IDENTITY</span>
 </code></pre></div>
-<p>permite conocer el último valor insertado en el campo ID de la tabla. Debe ejecutarse <strong>después de la inserción</strong>. Esto difiere de los casos SGBD, [Firebird] y [Postgres], en los que se solicitaba el valor de la clave primaria de la persona añadida <strong>antes de la inserción</strong>, pero es análogo a la generación de la clave primaria de SGBD y MySQL. Lo utilizaremos en el archivo [personnes-sqlexpress.xml], que recopila las órdenes SQL emitidas en la base de datos.</p>
-<h2 id="202-el-proyecto-eclipse-de-las-capas-dao-y-service">20.2. <span style="color: #4f81bd">El proyecto Eclipse de las capas [dao] y [service]</span></h2>
-<p>Para desarrollar las capas [dao] y [service] de nuestra aplicación con la base de datos [SQL Server Express], utilizaremos el siguiente proyecto Eclipse [mvc-personnes-06]:</p>
+<p>permite conocer el último valor introducido en el campo ID de la tabla. Debe ejecutarse <strong>tras la inserción</strong>. Esto difiere de las consultas SGBD, [Firebird] y [Postgres], en las que se solicitaba el valor de la clave primaria de la persona añadida <strong>antes de la inserción</strong>, pero es similar a la generación de la clave primaria de los archivos SGBD y MySQL. Lo utilizaremos en el archivo [personnes-sqlexpress.xml], que recopila las órdenes SQL emitidas en la base de datos.</p>
+<h2 id="202-el-proyecto-de-eclipse-de-las-capas-dao-y-service">20.2. <span style="color: #4f81bd"><strong>El proyecto de Eclipse de las capas [dao] y [service]</strong></span></h2>
+<p>Para desarrollar las capas [dao] y [service] de nuestra aplicación con la base de datos [SQL Server Express], utilizaremos el siguiente proyecto de Eclipse [mvc-personnes-06]:</p>
 <p><img src="images/10000000000000DD0000006013F09E8F.png" width="155" height="67" style="width:4.09cm;height:1.776cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000DD0000006013F09E8F.png" /></p>
-<p>El proyecto es un simple proyecto Java, no un proyecto web Tomcat.</p>
+<p>El proyecto es un simple proyecto Java, no un proyecto web de Tomcat.</p>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
 <p>Carpeta [src]</p>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
 <p>Esta carpeta contiene los códigos fuente de las capas [dao] y [service]:</p>
 <p><img src="images/100000000000011A0000015FF25DC799.png" width="197" height="246" style="width:5.219cm;height:6.496cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011A0000015FF25DC799.png" /></p>
-<p>Todos los archivos que incluyen [sqlexpress] en su nombre pueden haber sufrido o no modificaciones con respecto a las versiones Firebird, Postgres y MySQL. A continuación, solo describimos aquellos que han sido modificados.</p>
+<p>Todos los archivos que incluyen [sqlexpress] en su nombre pueden haber sufrido o no modificaciones con respecto a las versiones de Firebird, Postgres y MySQL. A continuación, solo describimos aquellos que han sido modificados.</p>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
 <p>Carpeta [database]</p>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
@@ -1144,12 +1144,12 @@
 <span class="normal"><a href="#__codelineno-2-63">63</a></span>
 <span class="normal"><a href="#__codelineno-2-64">64</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="c1">-- SQL Manager 2005 Lite para SQL Server (2.2.0.1)</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2"></a><span class="c1">-- ---------------------------------------</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="c1">-- Host : (local)\SQLEXPRESS</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="c1">-- Base de datos : dbpersonnes</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="c1">-- Host     : (local)\SQLEXPRESS</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="c1">-- Base de datos: dbpersonnes</span>
 <a id="__codelineno-2-5" name="__codelineno-2-5"></a>
 <a id="__codelineno-2-6" name="__codelineno-2-6"></a>
 <a id="__codelineno-2-7" name="__codelineno-2-7"></a><span class="c1">--</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8"></a><span class="c1">-- Estructura de la tabla PERSONNES : </span>
+<a id="__codelineno-2-8" name="__codelineno-2-8"></a><span class="c1">-- Estructura de la tabla PERSONNES: </span>
 <a id="__codelineno-2-9" name="__codelineno-2-9"></a><span class="c1">--</span>
 <a id="__codelineno-2-10" name="__codelineno-2-10"></a>
 <a id="__codelineno-2-11" name="__codelineno-2-11"></a><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="p">[</span><span class="n">dbo</span><span class="p">].[</span><span class="n">PERSONNES</span><span class="p">]</span><span class="w"> </span><span class="p">(</span>
@@ -1168,7 +1168,7 @@
 <a id="__codelineno-2-24" name="__codelineno-2-24"></a><span class="k">GO</span>
 <a id="__codelineno-2-25" name="__codelineno-2-25"></a>
 <a id="__codelineno-2-26" name="__codelineno-2-26"></a><span class="c1">--</span>
-<a id="__codelineno-2-27" name="__codelineno-2-27"></a><span class="c1">-- Data para la tabla PERSONNES (LIMIT 0,500)</span>
+<a id="__codelineno-2-27" name="__codelineno-2-27"></a><span class="c1">-- Datos de la tabla PERSONNES  (LIMIT 0,500)</span>
 <a id="__codelineno-2-28" name="__codelineno-2-28"></a><span class="c1">--</span>
 <a id="__codelineno-2-29" name="__codelineno-2-29"></a>
 <a id="__codelineno-2-30" name="__codelineno-2-30"></a><span class="k">SET</span><span class="w"> </span><span class="n">IDENTITY_INSERT</span><span class="w"> </span><span class="p">[</span><span class="n">dbo</span><span class="p">].[</span><span class="n">PERSONNES</span><span class="p">]</span><span class="w"> </span><span class="k">ON</span>
@@ -1193,7 +1193,7 @@
 <a id="__codelineno-2-49" name="__codelineno-2-49"></a><span class="k">GO</span>
 <a id="__codelineno-2-50" name="__codelineno-2-50"></a>
 <a id="__codelineno-2-51" name="__codelineno-2-51"></a><span class="c1">--</span>
-<a id="__codelineno-2-52" name="__codelineno-2-52"></a><span class="c1">-- Definición de índices : </span>
+<a id="__codelineno-2-52" name="__codelineno-2-52"></a><span class="c1">-- Definición de índices: </span>
 <a id="__codelineno-2-53" name="__codelineno-2-53"></a><span class="c1">--</span>
 <a id="__codelineno-2-54" name="__codelineno-2-54"></a>
 <a id="__codelineno-2-55" name="__codelineno-2-55"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="p">[</span><span class="n">dbo</span><span class="p">].[</span><span class="n">PERSONNES</span><span class="p">]</span>
@@ -1213,26 +1213,25 @@
 <p>Esta carpeta contiene los archivos necesarios para la aplicación:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000148000001C3D66FF3ED.png" width="164" height="225" style="display:inline-block; margin:4px;width:4.339cm;height:5.965cm;" class="odt-zoomable" data-zoom-src="images/1000000000000148000001C3D66FF3ED.png" /></td></tr></table>
 
-<p>Cabe destacar la presencia del controlador jdbc [sqljdbc.jar], SGBD y [Sql Server Express]. Todos estos archivos forman parte de <em>la ruta de clases (Classpath)</em> del proyecto Eclipse.</p>
+<p>Cabe destacar la presencia del controlador JDBC [sqljdbc.jar], junto con SGBD y [Sql Server Express]. Todos estos archivos forman parte del <em>Classpath</em> del proyecto Eclipse.</p>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
-
-<h2 id="203-la-capa-dao">20.3. <span style="color: #4f81bd">La capa [dao]</span></h2>
+<h2 id="203-la-capa-dao">20.3. <span style="color: #4f81bd"><strong>La capa [dao]</strong></span></h2>
 <p>La capa [dao] es la siguiente:</p>
 <p><img src="images/100000000000012100000143A15CB24B.png" width="202" height="226" style="width:5.35cm;height:5.98cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012100000143A15CB24B.png" /></p>
-<p>Solo presentamos los cambios con respecto a version y [Firebird].</p>
+<p>Solo presentamos los cambios respecto a la versión [Firebird].</p>
 <p>El archivo de mapeo [personne-sqlexpress.xml] es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000e1">&lt;?xml</span><span style="color:#000000"> </span><span style="color:#0000e1">version=</span><span style="color:#000080">&quot;1.0&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">encoding=</span><span style="color:#000080">&quot;UTF-8&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">?&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000e1">&lt;!DOCTYPE</span><span style="color:#000000"> </span><span style="color:#0000e1">sqlMap</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000e1">PUBLIC</span><span style="color:#000000"> </span><span style="color:#000080">&quot;-//iBATIS.com//DTD SQL Map 2.0//EN&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#000080">&quot;http://www.ibatis.com/dtd/sql-map-2.dtd&quot;</span><span style="color:#0000e1">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;sqlMap&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- alias clase [Personne] --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- alias de la clase [Personne] --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000e1">&lt;typeAlias</span><span style="color:#000000"> </span><span style="color:#0000e1">alias=</span><span style="color:#000080">&quot;Personne.classe&quot;</span><span style="color:#000000"> </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">type=</span><span style="color:#000080">&quot;istia.st.mvc.personnes.entites.Personne&quot;</span><span style="color:#0000e1">/&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- tabla de asignación [PERSONNES] - objeto [Personne] --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- tabla de correspondencias [PERSONNES] - objeto [Personne] --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000e1">&lt;resultMap</span><span style="color:#000000"> </span><span style="color:#0000e1">id=</span><span style="color:#000080">&quot;Personne.map&quot;</span><span style="color:#000000"> </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">class=</span><span style="color:#000080">&quot;istia.st.mvc.personnes.entites.Personne&quot;</span><span style="color:#0000e1">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">&lt;result</span><span style="color:#000000"> </span><span style="color:#0000e1">property=</span><span style="color:#000080">&quot;id&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">column=</span><span style="color:#000080">&quot;ID&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">/&gt;</span></span></span>
@@ -1246,24 +1245,24 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- lista de todas las personas --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000e1">&lt;select</span><span style="color:#000000"> </span><span style="color:#0000e1">id=</span><span style="color:#000080">&quot;Personne.getAll&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">resultMap=</span><span style="color:#000080">&quot;Personne.map&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">&gt;</span><span style="color:#000000"> select ID, VERSION, NOM, </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        PRENOM, DATENAISSANCE, MARIE, NBENFANTS FROM PERSONNES</span><span style="color:#0000e1">&lt;/select&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- ponerse en contacto con una persona concreta --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- obtener una persona en concreto --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">&lt;select</span><span style="color:#000000"> </span><span style="color:#0000e1">id=</span><span style="color:#000080">&quot;Personne.getOne&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">resultMap=</span><span style="color:#000080">&quot;Personne.map&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">&gt;</span><span style="color:#000000">select ID, VERSION, NOM, </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        PRENOM, DATENAISSANCE, MARIE, NBENFANTS FROM PERSONNES WHERE ID=#valor#&lt;/select&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- añadir una persona --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000e1">&lt;insert</span><span style="color:#000000"> </span><span style="color:#0000e1">id=</span><span style="color:#000080">&quot;Personne.insertOne&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">parameterClass=</span><span style="color:#000080">&quot;Personne.classe&quot;</span><span style="color:#0000e1">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        insert into </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        PERSONNES(VERSION, NOM, PRENOM, DATENAISSANCE, MARIE, NBENFANTS) </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        VALUES(#version#, #nombre#, #nombre#, #dateNaissance#, #señora#, </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        VALUES(#versión#, #apellidos#, #nombre#, #dateNaissance#, #marie#, </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        #nbEnfants#) </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">&lt;selectKey</span><span style="color:#000000"> </span><span style="color:#0000e1">keyProperty=</span><span style="color:#000080">&quot;id&quot;</span><span style="color:#0000e1">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            select @@IDENTITY as value</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">&lt;/selectKey&gt;</span><span style="color:#000000">         </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000e1">&lt;/insert&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- actualizar una persona --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- actualizar un usuario --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000e1">&lt;update</span><span style="color:#000000"> </span><span style="color:#0000e1">id=</span><span style="color:#000080">&quot;Personne.updateOne&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">parameterClass=</span><span style="color:#000080">&quot;Personne.classe&quot;</span><span style="color:#0000e1">&gt;</span><span style="color:#000000"> update </span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        PERSONNES set VERSION=#version#+1, NOM=#nom#, PRENOM=#prenom#, DATENAISSANCE=#dateNaissance#, </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        PERSONNES set VERSION=#versión#+1, NOM=#apellidos#, PRENOM=#nombre#, DATENAISSANCE=#dateNaissance#, </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        MARIE=#marie#, NBENFANTS=#nbEnfants# WHERE ID=#id# y </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        VERSION=#version#&lt;/update&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        VERSION=#versión#&lt;/update&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- eliminar a una persona --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000e1">&lt;delete</span><span style="color:#000000"> </span><span style="color:#0000e1">id=</span><span style="color:#000080">&quot;Personne.deleteOne&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">parameterClass=</span><span style="color:#000080">&quot;int&quot;</span><span style="color:#0000e1">&gt;</span><span style="color:#000000"> delete FROM PERSONNES WHERE </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        ID=#valor# &lt;/delete&gt;</span></span>
@@ -1273,19 +1272,19 @@
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/sqlMap&gt;</span></span>
 </code></pre></div>
 
-<p>Es el mismo contenido que [personnes-firebird.xml], salvo por los siguientes detalles:</p>
+<p>El contenido es el mismo que el de [personnes-firebird.xml], salvo por los siguientes detalles:</p>
 <ul>
   <li><span style="color: #000000">la orden SQL «Personne.insertOne» ha cambiado las líneas 29-37:</span>
   </li>
-  <li><span style="color: #000000">la orden de inserción SQL se ejecuta antes de la orden SELECT, lo que permitirá recuperar el valor de la clave primaria de la línea insertada</span>
+  <li><span style="color: #000000">la orden de inserción SQL se ejecuta antes que la orden SELECT, lo que permitirá recuperar el valor de la clave primaria de la línea insertada</span>
   </li>
   <li><span style="color: #000000">la orden de inserción SQL no tiene ningún valor para la columna ID de la tabla [PERSONNES]</span>
   </li>
 </ul>
 
-<p><span style="color: #000000">Esto refleja el ejemplo de inserción que hemos comentado </span>en el apartado<a href="#dao-sqlexpress-exemple-insertion"><u><span style="color: #0563c1"> 20.1</span></u></a><span style="color: #000000">. Cabe señalar que aquí se repite el problema de inserciones simultáneas por parte de diferentes subprocesos descrito para MySQL en el apartado</span><a href="aplicacion-web-mvc-en-una-arquitectura-de-tres-capas---ejemplo-5-mysql.html#pb-select-after-insert-mysql"><u><span style="color: #0563c1"> 19.3</span></u></a><span style="color: #000000">.</span></p>
-<p><span style="color: #000000">La clase de implementación [DaoImplCommon] de la capa [dao] es la de las tres versiones anteriores.</span></p>
-<p><span style="color: #000000">La configuración de la capa [dao] se ha adaptado a SGBD y [SQL Express]. Así, el archivo de configuración [spring-config-test-dao-sqlexpress.xml] es el siguiente:</span></p>
+<p><span style="color: #000000">Esto refleja el ejemplo de inserción que hemos comentado </span>en el apartado<a href="#dao-sqlexpress-exemple-insertion"><u><span style="color: #0563c1"> 20.1</span></u></a><span style="color: #000000">. Cabe señalar que aquí se repite el problema de las inserciones simultáneas por parte de diferentes subprocesos descrito para MySQL en el apartado</span><a href="aplicacion-web-mvc-en-una-arquitectura-de-tres-capas---ejemplo-5-mysql.html#pb-select-after-insert-mysql"><u><span style="color: #0563c1"> 19.3</span></u></a><span style="color: #000000">.</span></p>
+<p><span style="color: #000000">La clase de implementación [DaoImplCommon] de la capa [dao] es la misma que la de las tres versiones anteriores.</span></p>
+<p><span style="color: #000000">La configuración de la capa [dao] se ha adaptado a SGBD y [SQL Express]. Así pues, el archivo de configuración [spring-config-test-dao-sqlexpress.xml] es el siguiente:</span></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000e1">&lt;?xml</span><span style="color:#000000"> </span><span style="color:#0000e1">version=</span><span style="color:#000080">&quot;1.0&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">encoding=</span><span style="color:#000080">&quot;ISO_8859-1&quot;</span><span style="color:#0000e1">?&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000e1">&lt;!DOCTYPE</span><span style="color:#000000"> </span><span style="color:#0000e1">beans</span><span style="color:#000000"> </span><span style="color:#0000e1">SYSTEM</span><span style="color:#000000"> </span><span style="color:#000080">&quot;http://www.springframework.org/dtd/spring-beans.dtd&quot;</span><span style="color:#0000e1">&gt;</span></span></span>
@@ -1326,59 +1325,58 @@
 </code></pre></div>
 
 <ul>
-  <li><span style="color: #000000">líneas 5-19: el bean [dataSource] ahora hace referencia a la base de datos [SQL Express] [dbpersonnes], cuyo administrador es [sa] con la contraseña [msde]. El lector modificará esta configuración según su propio entorno.</span>
+  <li><span style="color: #000000">líneas 5-19: el bean [dataSource] ahora hace referencia a la base de datos [SQL Express] [dbpersonnes], cuyo administrador es [sa] con la contraseña [msde]. El lector deberá modificar esta configuración según su propio entorno.</span>
   </li>
   <li><span style="color: #000000">Línea 31: la clase [DaoImplCommon] es la clase de implementación de la capa [dao]</span>
   </li>
 </ul>
 
-<p><span style="color: #000000">La línea 11 merece una explicación:</span></p>
+<p><span style="color: #000000">La línea 11 requiere una explicación:</span></p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>            &lt;value&gt;jdbc:sqlserver://localhost\\SQLEXPRESS:4000;databaseName=dbpersonnes&lt;/value&gt;
 </code></pre></div>
 <ul>
-  <li><b>//localhost</b><span style="color: #000000">: indica que el servidor SQL Express se encuentra en la misma máquina que nuestra aplicación Java</span>
+  <li><b>//localhost</b><span style="color: #000000">: indica que el servidor SQL Express se encuentra en el mismo equipo que nuestra aplicación Java</span>
   </li>
-  <li><b>\\SQLEXPRESS</b><span style="color: #000000">: es el nombre de una instancia de SQL Server. Parece que pueden ejecutarse varias instancias al mismo tiempo. Por lo tanto, parece lógico nombrar la instancia a la que nos dirigimos. Este nombre se puede obtener gracias a [SQL Server Configuration Manager], que normalmente se instala al mismo tiempo que SQL Express:</span>
+  <li><b>\\SQLEXPRESS</b><span style="color: #000000">: es el nombre de una instancia de SQL Server. Parece que pueden ejecutarse varias instancias al mismo tiempo. Por lo tanto, parece lógico nombrar la instancia a la que nos dirigimos. Este nombre se puede obtener a través de [SQL Server Configuration Manager], que normalmente se instala al mismo tiempo que SQL Express:</span>
   </li>
 </ul>
 
 <p><img src="images/10000000000003580000006E74843248.png" width="599" height="77" style="width:15.85cm;height:2.037cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003580000006E74843248.png" /></p>
 <p><img src="images/10000000000001CB000000964D7A8B81.png" width="321" height="105" style="width:8.5cm;height:2.778cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001CB000000964D7A8B81.png" /></p>
 <ul>
-  <li><b>4000</b><span style="color: #000000">: puerto de escucha de SQL Express. Esto depende de la configuración del servidor. Por defecto, funciona con puertos dinámicos, por lo que no se conocen de antemano. Por lo tanto, no se especifica ningún puerto en url JDBC. En este caso, hemos trabajado con un puerto fijo, el puerto 4000. Esto se consigue mediante la configuración:</span>
+  <li><b>4000</b><span style="color: #000000">: puerto de escucha de SQL Express. Esto depende de la configuración del servidor. Por defecto, funciona con puertos dinámicos, por lo que no se conocen de antemano. Por lo tanto, no se especifica ningún puerto en la URL JDBC. En este caso, hemos trabajado con un puerto fijo, el puerto 4000. Esto se consigue mediante la siguiente configuración:</span>
   </li>
 </ul>
 
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000554000002DD4D208404.png" width="680" height="366" style="display:inline-block; margin:4px;width:17.997cm;height:9.671cm;" class="odt-zoomable" data-zoom-src="images/1000000000000554000002DD4D208404.png" /></td></tr></table>
 
 <ul>
-  <li><span style="color: #000000">el atributo </span><b>dataBaseName </b><span style="color: #000000">establece la base de datos con la que se desea trabajar. Es la que se ha creado con el cliente EMS:</span>
+  <li><span style="color: #000000">El atributo </span><b>dataBaseName </b><span style="color: #000000">establece la base de datos con la que se desea trabajar. Es la que se ha creado con el cliente EMS:</span>
   </li>
 </ul>
 
-<p><span style="color: #000000"> </span></p>
 <p><img src="images/10000000000001160000007A38BBB3A2.png" width="194" height="85" style="width:5.129cm;height:2.251cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001160000007A38BBB3A2.png" /></p>
 <p><span style="color: #000000">Una vez realizadas estas modificaciones, podemos pasar a las pruebas.</span></p>
 <h2 id="204-las-pruebas-de-las-capas-dao-y-service">20.4. <span style="color: #4f81bd">Las pruebas de las capas [dao] y [service]</span></h2>
-<p><span style="color: #000000">Las pruebas de las capas [dao] y [service] son las mismas que para version y [Firebird]. Los resultados obtenidos son los siguientes:</span></p>
+<p><span style="color: #000000">Las pruebas de las capas [dao] y [service] son las mismas que para la versión [Firebird]. Los resultados obtenidos son los siguientes:</span></p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000557000001BF83FC6A22.png" width="680" height="222" style="display:inline-block; margin:4px;width:17.997cm;height:5.884cm;" class="odt-zoomable" data-zoom-src="images/1000000000000557000001BF83FC6A22.png" /></td></tr></table>
 
-<p><span style="color: #000000">Se observa que las pruebas se han superado con éxito con la implementación [DaoImplCommon]. No tendremos que derivar esta clase, como había sido necesario hacer con SGBD y [Firebird].</span></p>
+<p><span style="color: #000000">Se observa que las pruebas se han superado con éxito con la implementación [DaoImplCommon]. No tendremos que derivar esta clase, como había sido necesario hacer con las versiones SGBD y [Firebird].</span></p>
 <h2 id="205-pruebas-de-la-aplicacion-web">20.5. <span style="color: #4f81bd">Pruebas de la aplicación [web]</span></h2>
-<p><span style="color: #000000">Para probar la aplicación web con SGBD y [SQL Server Express], creamos un proyecto Eclipse [mvc-personnes-06B] de forma análoga a la utilizada para crear los proyectos web anteriores.</span></p>
+<p><span style="color: #000000">Para probar la aplicación web con SGBD y [SQL Server Express], creamos un proyecto Eclipse [mvc-personnes-06B] de forma similar a como se hizo para crear los proyectos web anteriores.</span></p>
 <p><span style="color: #000000">Implementamos el proyecto web [mvc-personnes-05B] en Tomcat:</span></p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000015D000000909290E155.png" width="244" height="101" style="display:inline-block; margin:4px;width:6.451cm;height:2.662cm;" class="odt-zoomable" data-zoom-src="images/100000000000015D000000909290E155.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001320000005981FE0E27.png" width="214" height="62" style="display:inline-block; margin:4px;width:5.65cm;height:1.642cm;" class="odt-zoomable" data-zoom-src="images/10000000000001320000005981FE0E27.png" /></td></tr></table>
 
 <p><span style="color: #000000">Se inicia el servidor Express SGBD SQL. El contenido de la tabla [PERSONNES] es entonces el siguiente:</span></p>
 <p><img src="images/10000000000002A3000000B23A928649.png" width="472" height="125" style="width:12.501cm;height:3.297cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002A3000000B23A928649.png" /></p>
-<p><span style="color: #000000">A continuación, se inicia Tomcat. Con un navegador, solicitamos el url [http://localhost:8080/mvc-personnes-06B]:</span></p>
+<p><span style="color: #000000">A continuación, se inicia Tomcat. Desde un navegador, accedemos a la URL [http://localhost:8080/mvc-personnes-06B]:</span></p>
 <p><img src="images/100000000000029B0000010A8953CADB.png" width="466" height="186" style="width:12.321cm;height:4.914cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000029B0000010A8953CADB.png" /></p>
 <p><span style="color: #000000">Añadimos    una nueva persona mediante el enlace [Ajout]:</span></p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001970000017571123683.png" width="285" height="261" style="display:inline-block; margin:4px;width:7.541cm;height:6.911cm;" class="odt-zoomable" data-zoom-src="images/10000000000001970000017571123683.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000002350000012A3978E146.png" width="337" height="178" style="display:inline-block; margin:4px;width:8.909cm;height:4.699cm;" class="odt-zoomable" data-zoom-src="images/10000000000002350000012A3978E146.png" /></td></tr></table>
 
 <p><span style="color: #000000">Comprobamos la incorporación en la base de datos:</span></p>
 <p><img src="images/10000000000002A4000000C41A668F4E.png" width="473" height="137" style="width:12.52cm;height:3.63cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002A4000000C41A668F4E.png" /></p>
-<p><span style="color: #000000">Se invita al lector a realizar otras pruebas [modification, suppression].</span></p>
+<p><span style="color: #000000">Se invita al lector a realizar más pruebas con [modification, suppression].</span></p>
 
 
 

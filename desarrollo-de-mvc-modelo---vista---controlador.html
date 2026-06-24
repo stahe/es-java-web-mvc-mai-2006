@@ -12,7 +12,7 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/es-java-web-mvc-mai-2006/desarrollo-mvc-modelo---vista---controlador.html">
+        <link rel="canonical" href="https://stahe.github.io/es-java-web-mvc-mai-2006/desarrollo-de-mvc-modelo---vista---controlador.html">
       
       
         <link rel="prev" href="fundamentos-del-desarrollo-web-en-java.html">
@@ -29,7 +29,7 @@
     
     
       
-        <title>4. Desarrollo MVC (Modelo – Vista – Controlador) - Fundamentos del desarrollo web MVC en Java a través de ejemplos</title>
+        <title>4. Desarrollo de MVC (Modelo – Vista – Controlador) - Fundamentos del desarrollo web MVC en Java a través de ejemplos</title>
       
     
     
@@ -94,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#4-desarrollo-mvc-modelo-vista-controlador" class="md-skip">
+        <a href="#4-desarrollo-de-mvc-modelo-vista-controlador" class="md-skip">
           Skip to content
         </a>
       
@@ -130,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              4. Desarrollo MVC (Modelo – Vista – Controlador)
+              4. Desarrollo de MVC (Modelo – Vista – Controlador)
             
           </span>
         </div>
@@ -395,14 +395,14 @@
         
       
       
-      <a href="desarrollo-mvc-modelo---vista---controlador.html" class="md-nav__link md-nav__link--active">
+      <a href="desarrollo-de-mvc-modelo---vista---controlador.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Desarrollo MVC (Modelo – Vista – Controlador)
+    4. Desarrollo de MVC (Modelo – Vista – Controlador)
   
 
     
@@ -430,7 +430,7 @@
   <span class="md-ellipsis">
     
   
-    5. Aplicación web MVC [personne] – version 1
+    5. Aplicación web MVC [personne] – versión 1
   
 
     
@@ -457,7 +457,7 @@
   <span class="md-ellipsis">
     
   
-    6. Aplicación web MVC [personne] – version 2
+    6. Aplicación web MVC [personne] – versión 2
   
 
     
@@ -484,7 +484,7 @@
   <span class="md-ellipsis">
     
   
-    7. Aplicación web MVC [personne] – version 3
+    7. Aplicación web MVC [personne] – versión 3
   
 
     
@@ -538,7 +538,7 @@
   <span class="md-ellipsis">
     
   
-    9. Aplicación web MVC [personne] – version 4
+    9. Aplicación web MVC [personne] – versión 4
   
 
     
@@ -565,7 +565,7 @@
   <span class="md-ellipsis">
     
   
-    10. Aplicación web MVC [personne] – version 5
+    10. Aplicación web MVC [personne] – versión 5
   
 
     
@@ -592,7 +592,7 @@
   <span class="md-ellipsis">
     
   
-    11. Aplicación web MVC [personne] – version 6
+    11. Aplicación web MVC [personne] – versión 6
   
 
     
@@ -619,7 +619,7 @@
   <span class="md-ellipsis">
     
   
-    12. Aplicación web MVC [personne] – version 7
+    12. Aplicación web MVC [personne] – versión 7
   
 
     
@@ -646,7 +646,7 @@
   <span class="md-ellipsis">
     
   
-    13. Aplicación web MVC [personne] – version 8
+    13. Aplicación web MVC [personne] – versión 8
   
 
     
@@ -920,15 +920,15 @@
 
 
 <p><span id="mvc-3tier" name="mvc-3tier" class="odt-bookmark-anchor"></span></p>
-<h1 id="4-desarrollo-mvc-modelo-vista-controlador">4. <span style="color: #365f91"><strong>Desarrollo MVC (Modelo – Vista – Controlador)</strong></span></h1>
+<h1 id="4-desarrollo-de-mvc-modelo-vista-controlador">4. <span style="color: #365f91">Desarrollo de MVC (Modelo – Vista – Controlador)</span></h1>
 <p>Una aplicación web suele tener una arquitectura de tres capas:</p>
 <p><img src="images/1000000000000440000000AA79C81013.png" width="544" height="85" style="width:14.393cm;height:2.249cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000440000000AA79C81013.png" /></p>
 <ul>
-  <li>la capa [dao] se encarga del acceso a los datos, en la mayoría de los casos datos persistentes dentro de un SGBD. Pero también pueden ser datos procedentes de sensores, de la red, etc.
+  <li>la capa [dao] se encarga del acceso a los datos, que suelen ser datos persistentes dentro de un SGBD. Pero también pueden ser datos procedentes de sensores, de la red, etc.
   </li>
-  <li>la capa [metier] implementa los algoritmos «de negocio» de la aplicación. Esta capa es independiente de cualquier tipo de interfaz con el usuario. Por lo tanto, debe poder utilizarse tanto con una interfaz de consola como con una interfaz web o una interfaz de cliente enriquecida. Así, debe poder probarse fuera de la interfaz web y, en particular, con una interfaz de consola. Suele ser la capa más estable de la arquitectura. No cambia si se modifica la interfaz de usuario o la forma de acceder a los datos necesarios para el funcionamiento de la aplicación. 
+  <li>La capa [metier] implementa los algoritmos «de negocio» de la aplicación. Esta capa es independiente de cualquier tipo de interfaz con el usuario. Por lo tanto, debe poder utilizarse tanto con una interfaz de consola como con una interfaz web o una interfaz de cliente enriquecida. Así, debe poder probarse al margen de la interfaz web y, en particular, con una interfaz de consola. Suele ser la capa más estable de la arquitectura. No cambia aunque se modifique la interfaz de usuario o la forma de acceder a los datos necesarios para el funcionamiento de la aplicación. 
   </li>
-  <li>La capa [interface utilisateur], que es la interfaz (a menudo gráfica) que permite al usuario controlar la aplicación y recibir información de ella.
+  <li>la capa [interface utilisateur], que es la interfaz (a menudo gráfica) que permite al usuario controlar la aplicación y recibir información de la misma.
   </li>
 </ul>
 
@@ -940,16 +940,16 @@
   </li>
   <li>si, para procesar esta solicitud, la capa [métier] necesita datos, los solicita a la capa [dao]
   </li>
-  <li>cada capa consultada envía su respuesta a la capa de la izquierda hasta llegar a la respuesta final al usuario.
+  <li>cada capa consultada envía su respuesta a la capa situada a su izquierda hasta que se envía la respuesta final al usuario.
   </li>
 </ul>
 
-<p>Las capas [métier] y [dao] se utilizan normalmente a través de interfaces Java. Así, la capa [métier] solo conoce de la capa [dao] su interfaz o interfaces, y no conoce las clases que las implementan. Esto es lo que garantiza la independencia entre las capas: cambiar la implementación de la capa [dao] no tiene ninguna repercusión en la capa [métier], siempre y cuando no se modifique la definición de la interfaz de la capa [dao]. Lo mismo ocurre entre las capas [interface utilisateur] y [métier].</p>
-<p>La arquitectura MVC (Modelo – Vista – Controlador) se sitúa en la capa [interface utilisateur] cuando esta es una interfaz web:</p>
+<p>Las capas [métier] y [dao] se utilizan normalmente a través de interfaces Java. Así, la capa [métier] solo conoce de la capa [dao] su interfaz o interfaces, y desconoce las clases que las implementan. Esto es lo que garantiza la independencia de las capas entre sí: cambiar la implementación de la capa [dao] no tiene ninguna repercusión en la capa [métier], siempre y cuando no se modifique la definición de la interfaz de la capa [dao]. Lo mismo ocurre entre las capas [interface utilisateur] y [métier].</p>
+<p>La arquitectura MVC (Modelo – Vista – Controlador) se integra en la capa [interface utilisateur] cuando esta es una interfaz web:</p>
 <p><img src="images/100000000000044A000001096FF0D59E.png" width="549" height="133" style="width:14.526cm;height:3.507cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000044A000001096FF0D59E.png" /></p>
 <p>El procesamiento de una solicitud de un cliente se lleva a cabo siguiendo los siguientes pasos:</p>
 <ol>
-  <li>el cliente realiza una solicitud al controlador. Este recibe todas las solicitudes de clients. Es la puerta de entrada de la aplicación. Es la <b>C </b>de MVC.
+  <li>el cliente envía una solicitud al controlador. Este recibe todas las solicitudes de los clientes. Es la puerta de entrada de la aplicación. Es la <b>«C» </b>de MVC.
   </li>
   <li>El controlador <b>C </b>procesa esta solicitud. Para ello, puede necesitar la ayuda de la capa de negocio. Una vez procesada la solicitud del cliente, esta puede generar diversas respuestas. Un ejemplo clásico es:
     <ul>
@@ -959,58 +959,58 @@
       </li>
     </ul>
   </li>
-  <li>el controlador elige la respuesta (= vista) que se enviará al cliente. Elegir la respuesta que se enviará al cliente requiere varios pasos:
+  <li>el controlador elige la respuesta (= vista) que se va a enviar al cliente. Elegir la respuesta que se va a enviar al cliente requiere varios pasos:
     <ul>
-      <li>elegir el objeto que generará la respuesta. Es lo que se denomina la vista <b>V</b>, la <b>V </b>de MVC. Esta elección depende, por lo general, del resultado de la ejecución de la acción solicitada por el usuario.
+      <li>seleccionar el objeto que generará la respuesta. Es lo que se denomina la vista <b>V</b>, la <b>V </b>de MVC. Esta elección depende, por lo general, del resultado de la ejecución de la acción solicitada por el usuario.
       </li>
-      <li>proporcionarle los datos que necesita para generar esta respuesta. De hecho, esta suele contener información calculada por el controlador. Esta información forma lo que se denomina el modelo <b>M </b>de la vista, la <b>M </b>de MVC.
+      <li>proporcionarle los datos que necesita para generar dicha respuesta. De hecho, esta suele contener información calculada por el controlador. Esta información conforma lo que se denomina el modelo <b>M </b>de la vista, la <b>M </b>de MVC.
       </li>
-      <li>El paso 3 consiste, por tanto, en la elección de una vista <b>V </b>y en la construcción del modelo <b>M </b>necesario para ella.
+      <li>Por lo tanto, el paso 3 consiste en elegir una vista <b>V </b>y en construir el modelo <b>M </b>necesario para ella.
       </li>
     </ul>
   </li>
-  <li>El controlador <b>C </b>solicita a la vista elegida que se muestre. Se trata, en la mayoría de los casos, de ejecutar un método concreto de la vista <b>V </b>encargado de generar la respuesta al cliente. En este documento, llamaremos vista tanto al objeto que genera la respuesta al cliente como a la propia respuesta. La documentación MVC no es explícita en este punto. Si fuera la respuesta la que debiera llamarse vista, podríamos llamar generador de vista al objeto que genera dicha respuesta.
+  <li>El controlador <b>C </b>solicita que se muestre la vista seleccionada. En la mayoría de los casos, esto consiste en ejecutar un método concreto de la vista <b>V </b>encargado de generar la respuesta al cliente. En este documento, denominaremos «vista» tanto al objeto que genera la respuesta al cliente como a la propia respuesta. La documentación MVC no es explícita en este punto. Si fuera la respuesta la que debiera denominarse «vista», podríamos llamar «generador de vista» al objeto que genera dicha respuesta.
   </li>
   <li>El generador de vista <b>V </b>utiliza la plantilla <b>M </b>preparada por el controlador <b>C </b>para inicializar las partes dinámicas de la respuesta que debe enviar al cliente.
   </li>
-  <li>La respuesta se envía al cliente. La forma exacta de esta depende del generador de vistas. Puede ser un flujo HTML, PDF, Excel, ...
+  <li>La respuesta se envía al cliente. La forma exacta de esta depende del generador de vistas. Puede ser un flujo HTML, PDF, Excel, etc.
   </li>
 </ol>
 
-<p>La metodología de desarrollo web MVC no requiere necesariamente herramientas externas. Así, se puede desarrollar una aplicación web Java con una arquitectura MVC utilizando un simple JDK y las bibliotecas básicas de desarrollo web. Un método que se puede utilizar para aplicaciones sencillas es el siguiente:</p>
+<p>La metodología de desarrollo web MVC no requiere necesariamente herramientas externas. Así, se puede desarrollar una aplicación web en Java con una arquitectura MVC utilizando un simple JDK y las bibliotecas básicas de desarrollo web. Un método que se puede utilizar para aplicaciones sencillas es el siguiente:</p>
 <ul>
-  <li>el controlador lo gestiona un único servlet. Es el <b>C </b>de MVC.
+  <li>el controlador lo gestiona un único servlet. Es la <b>«C» </b>de MVC.
   </li>
-  <li>Todas las solicitudes del cliente contienen un atributo <b>«action»</b>, por ejemplo (http://.../appli?<b>action=liste</b>).
+  <li>Todas las solicitudes del cliente contienen un atributo <b>«action»</b>, por ejemplo (<b>http://.../appli?action=liste</b>).
   </li>
-  <li>Según el valor del atributo <b>«action»</b>, el servlet ejecuta un método interno de tipo [doAction(...)].
+  <li>En función del valor del atributo <b>«action»</b>, el servlet ejecuta un método interno de tipo [doAction(...)].
   </li>
   <li>El método [doAction] ejecuta la acción solicitada por el usuario. Para ello, si es necesario, utiliza la capa [métier].
   </li>
   <li>En función del resultado de la ejecución, el método [doAction] decide qué página JSP se va a mostrar. Se trata de la vista <b>V </b>del modelo MVC.
   </li>
-  <li>La página JSP tiene elementos dinámicos que debe proporcionar el servlet. El método [doAction] proporcionará estos elementos. Es el modelo de la vista, la <b>M </b>de MVC. Esta plantilla se coloca normalmente en el contexto de la solicitud (request.setAttribute(&quot;clave&quot;, &quot;valor&quot;), o, con menos frecuencia, en el contexto de la sesión o de la aplicación. Una página JSP tiene acceso a estos tres contextos.
+  <li>La página JSP contiene elementos dinámicos que debe proporcionar el servlet. El método [doAction] se encargará de proporcionar dichos elementos. Se trata del modelo de la vista, la <b>«M» </b>de MVC. Esta plantilla se suele colocar en el contexto de la solicitud (request.setAttribute(&quot;clave&quot;, &quot;valor&quot;)), o, con menos frecuencia, en el contexto de la sesión o de la aplicación. Una página JSP tiene acceso a estos tres contextos.
   </li>
-  <li>El método [doAction] muestra la vista transmitiendo el flujo de ejecución a la página JSP seleccionada. Para ello,  utiliza una instrucción del tipo [getServletContext() .getRequestDispatcher(&quot; pageJSP &quot;).forward(request, response)]    .
+  <li>El método [doAction] muestra la vista transfiriendo el flujo de ejecución a la página JSP seleccionada. Para ello, utiliza una instrucción del tipo [getServletContext() .getRequestDispatcher(&quot; pageJSP &quot;).forward(request, response)].
   </li>
 </ul>
 
 <p>Este patrón de diseño (Design Pattern) MVC se denomina «Front Controller» o patrón de controlador único. Un único servlet gestiona todas las solicitudes de todos los usuarios.</p>
 <p>Volvamos a la arquitectura de la aplicación web anterior:</p>
 <p><img src="images/100000000000039C00000162A72C5060.png" width="462" height="177" style="width:12.224cm;height:4.683cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000039C00000162A72C5060.png" /></p>
-<p>Esta arquitectura corresponde a la siguiente arquitectura ntier:</p>
+<p>Esta arquitectura se corresponde con la siguiente arquitectura ntier:</p>
 <p><img src="images/10000000000001DE000000B47F9D7A03.png" width="239" height="90" style="width:6.324cm;height:2.381cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001DE000000B47F9D7A03.png" /></p>
-<p>En realidad, solo hay una capa, la de la interfaz web. En general, una aplicación web MVC basada en servlets y páginas JSP tendrá la siguiente arquitectura:</p>
+<p>En realidad, solo hay una capa: la de la interfaz web. En general, una aplicación web MVC basada en servlets y páginas JSP tendrá la siguiente arquitectura:</p>
 <p><img src="images/10000000000004740000015E370B9BE9.png" width="570" height="175" style="width:15.081cm;height:4.63cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004740000015E370B9BE9.png" /></p>
-<p>Para aplicaciones sencillas, esta arquitectura es suficiente. Cuando se han escrito varias aplicaciones de este tipo, se observa que los servlets de dos aplicaciones diferentes:</p>
+<p>Para aplicaciones sencillas, esta arquitectura es suficiente. Cuando se han desarrollado varias aplicaciones de este tipo, se observa que los servlets de dos aplicaciones diferentes:</p>
 <ol>
   <li>tienen el mismo mecanismo para determinar qué método [doAction] hay que ejecutar para procesar la acción solicitada por el usuario
   </li>
-  <li>en realidad solo difieren en el contenido de estos métodos [doAction]
+  <li>en realidad solo se diferencian en el contenido de dichos métodos [doAction]
   </li>
 </ol>
 
-<p>Entonces, la tentación es grande de:</p>
+<p>Entonces, la tentación de:</p>
 <ul>
   <li>factorizar el procesamiento (1) en un servlet genérico que ignore la aplicación que lo utiliza
   </li>
@@ -1021,7 +1021,7 @@
 </ul>
 
 <p>Han surgido herramientas, a menudo denominadas «frameworks», para proporcionar estas facilidades a los desarrolladores. El más antiguo y probablemente el más conocido de ellos es <strong>Struts</strong> (http://struts.apache.org/). <strong>Jakarta Struts</strong> es un proyecto de <strong>la Apache Software Foundation</strong> (www.apache.org). Este framework se describe en (http://tahe.developpez.com/java/struts/).</p>
-<p>Aparecido más recientemente, el marco <strong>Spring</strong> (http://www.springframework.org/) ofrece facilidades análogas a las de Struts. Su uso se ha descrito en varios artículos (http://tahe.developpez.com/java/springmvc-part1/).</p>
+<p>El marco <strong>Spring</strong> (http://www.springframework.org/), de aparición más reciente, ofrece funcionalidades similares a las de Struts. Su uso se ha descrito en varios artículos (http://tahe.developpez.com/java/springmvc-part1/).</p>
 <p>A continuación, presentamos un ejemplo de arquitectura MVC basada en servlets y páginas JSP.</p>
 
 
